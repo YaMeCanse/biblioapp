@@ -4,7 +4,7 @@ export function crearSeed(hoy) {
     const en = (dias) => sumarDias(hoy, dias)
     return {
      libros: [
-        { id: 'L1', titulo: 'Ingeniería de Software', autor: 'Ian Sommerville',
+        { id: 'L1', titulo: 'Ingenieria de Software', autor: 'Ian Sommerville',
 tema: 'software', ejemplares: 2 },
         { id: 'L2', titulo: 'Redes de Computadoras', autor: 'Andrew Tanenbaum',
 tema: 'redes', ejemplares: 1 },
@@ -23,15 +23,15 @@ tema: 'programación', ejemplares: 3 },
     false },
           { id: 'P2', libroId: 'L2', usuario: 'ana', vence: en(1), devuelto:
     false },
-         { id: 'P3', libroId: 'L3', usuario: 'ana', vence: en(-2), devuelto:
+          { id: 'P3', libroId: 'L3', usuario: 'ana', vence: en(-2), devuelto:
     false },
-         { id: 'P4', libroId: 'L5', usuario: 'bruno', vence: en(3), devuelto:
+          { id: 'P4', libroId: 'L5', usuario: 'bruno', vence: en(3), devuelto:
     false },
-         { id: 'P5', libroId: 'L4', usuario: 'bruno', vence: en(4), devuelto:
+          { id: 'P5', libroId: 'L4', usuario: 'bruno', vence: en(4), devuelto:
     false },
-         { id: 'P6', libroId: 'L4', usuario: 'carla', vence: en(9), devuelto:
+          { id: 'P6', libroId: 'L4', usuario: 'carla', vence: en(9), devuelto:
     false },
-         { id: 'P7', libroId: 'L7', usuario: 'carla', vence: en(6), devuelto:
+          { id: 'P7', libroId: 'L7', usuario: 'carla', vence: en(6), devuelto:
     false },
         ],
     }

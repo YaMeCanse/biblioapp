@@ -15,7 +15,7 @@ describe ('HU-01 · prestamos activos', () => {
     it('no incluye los prestamos ya devueltos', () => {
         const prestamos = [
             { id: 'P1', libroid: 'L1', usuario: 'ana', vence: '2026-11-23', devuelto: true },
-            { id: 'P2', libroid: 'L2', usuario: 'ana', vence: '2026-11-23', devuelto: falce },
+            { id: 'P2', libroid: 'L2', usuario: 'ana', vence: '2026-11-23', devuelto: false },
          ]
          expect(prestamosActivos(prestamos, 'ana').map((p) => p.id)).toEqual(['P2'])
     })
