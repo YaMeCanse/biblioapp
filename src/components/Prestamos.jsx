@@ -10,7 +10,7 @@ export default function Prestamos({ datos, usuario}) {
             <h2 id="titulo-prestamos" className="mb-3 text-xl font-semibold">
                 Mis prestamos
             </h2>
-            {lista.lenght === 0 ? (
+            {lista.length === 0 ? (
                 <p className="rounded-lg bg-tarjeta p-4 shadow">No tienes prestamos activos.</p>
             ) : (
                 <ul className="space-y-3">

@@ -13,7 +13,7 @@ export default function App({ hoy = hoyISO() }) {
         <h1 className="text-xl font-bold">BiblioApp</h1>
       </header>
       <main className="flex-1 p-4">
-          <Prestamos datos={datos} usuarios={USUARIO} />
+          <Prestamos datos={datos} usuario={USUARIO} />
       </main>
     </div>
   )
