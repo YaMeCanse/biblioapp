@@ -24,7 +24,7 @@ export default function App({ hoy = hoyISO() }) {
   }
 
   function cancelar(id) {
-    actualizar(cancelarPrestamo(prestamos, id))
+    actualizar(cancelarPrestamos(prestamos, id))
   }
 
   function restablecer() {

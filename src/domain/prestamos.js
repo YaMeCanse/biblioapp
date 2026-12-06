@@ -17,6 +17,6 @@ export function reservarLibro ( prestamos, { libroId, usuario, hoy }) {
     return [...prestamos, nuevo]
 }
 
-export function cancelarPrestamos(prestamos, id) {
+export function cancelarPrestamos ( prestamos, id ) {
     return prestamos.filter((p) => p.id !== id)
 }

@@ -8,7 +8,7 @@ export default function Boton({ variante = 'primario', children, ...props})
 {
     return (
         <button
-        className={'min-h-11 rounded-lg px-4 font-semibold ${variantes[variante]}'}
+        className={`min-h-11 rounded-lg px-4 font-semibold ${variantes[variante]}`}
         {...props}
         >
             {children}
